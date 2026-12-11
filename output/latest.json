@@ -1,10 +1,10 @@
 {
-  "as_of_date": "2026-12-09",
-  "generated_at_chicago": "2026-12-10T03:42:37-06:00",
+  "as_of_date": "2026-12-10",
+  "generated_at_chicago": "2026-12-10T21:32:47-06:00",
   "timezone": "America/Chicago",
   "number_of_expirations": 60,
   "minimum_dte": 0.989583,
-  "maximum_dte": 1835.71875,
+  "maximum_dte": 1834.71875,
   "roots": [
     "SPX",
     "SPXO",
